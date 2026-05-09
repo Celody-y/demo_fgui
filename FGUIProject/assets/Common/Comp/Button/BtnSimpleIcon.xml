@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="154,46" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <controller name="ctrlIconType" alias="图标类型" pages="0,gold,1,gem" selected="0">
+    <remark page="0" value="金币"/>
+    <remark page="1" value="钻石"/>
+  </controller>
+  <controller name="ctrlColor" pages="0,blue,1,green,2,yellow,3,grey,4,red" selected="0">
+    <remark page="0" value="蓝"/>
+    <remark page="1" value="绿"/>
+    <remark page="2" value="橙"/>
+    <remark page="3" value="灰"/>
+    <remark page="4" value="红"/>
+  </controller>
+  <controller name="ctrlTxtColor" alias="文字颜色" pages="0,white,1,red" selected="0">
+    <remark page="0" value="白"/>
+    <remark page="1" value="红"/>
+  </controller>
+  <displayList>
+    <loader id="n3_t3db" name="n3" xy="0,0" size="154,46" url="ui://8or992bagx871pd">
+      <gearIcon controller="ctrlColor" pages="0,1,2,3,4" values="ui://8or992bagx871pd|ui://8or992bagx871py|ui://8or992bagx871pv|ui://8or992bagx871pg|ui://8or992bagx871pa"/>
+    </loader>
+    <loader id="n4_t3db" name="icon" xy="43,8" pivot="0.5,0.5" size="36,36" group="n6_t3db" url="ui://8or992bajoq0np" vAlign="middle" fill="scaleFree">
+      <gearIcon controller="ctrlIconType" pages="0,1" values="ui://8or992bajoq0np|ui://8or992bajoq0mw"/>
+    </loader>
+    <text id="n5_t3db" name="n5" xy="81,9" size="28,32" group="n6_t3db" fontSize="22" color="#ffffff" autoSize="none" shadowColor="#000000" shadowOffset="1,2" text="x5">
+      <gearColor controller="ctrlTxtColor" pages="1" values="#ff0000,#000000" default="#ffffff,#000000"/>
+    </text>
+    <group id="n6_t3db" name="boxIcon" xy="43,8" size="66,36" advanced="true" layout="hz" colGap="2" excludeInvisibles="true">
+      <relation target="" sidePair="center-center"/>
+    </group>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.9"/>
+  <relation target="n3_t3db" sidePair="width-width,height-height"/>
+</component>

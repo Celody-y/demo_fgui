@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="160,50" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <displayList>
+    <loader id="n3_f8xk" name="icoState" xy="27,6" size="97,39" url="ui://8or992baup0d1xk">
+      <gearIcon controller="button" pages="1" values="ui://8or992baup0d1xl" default="ui://8or992baup0d1xk"/>
+    </loader>
+    <image id="n4_f8xk" name="toggle" src="up0d1xm" fileName="Background/switch_handle.png" pkg="8or992ba" xy="30,5">
+      <gearXY controller="button" pages="1" values="74,5" default="30,5"/>
+    </image>
+  </displayList>
+  <Button mode="Check" sound="ui://grverqebf8xk17"/>
+</component>

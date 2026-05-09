@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,1334">
+  <displayList>
+    <loader id="n0_tzds" name="n0" xy="0,0" size="750,1334" url="ui://hza440zctjwh1" align="center" vAlign="middle" fill="scaleFree"/>
+    <text id="n1_tjwh" name="loadtxt" xy="269,1147" size="328,46" fontSize="32" color="#ffffff" vAlign="middle" autoSize="none" strokeColor="#000000" autoClearText="true" text="场景加载中 ......"/>
+    <component id="n2_tjwh" name="loadprogress" src="aut6kb" fileName="Comp/ProgressBar/HpProgressBar.xml" pkg="d415evci" xy="0,1203" size="750,20" controller="ctrlHpCount,1">
+      <ProgressBar max="100"/>
+    </component>
+  </displayList>
+</component>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,120">
+  <controller name="ctrlBg" alias="显示比较背景" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlWin" alias="战斗结果" pages="0,execute,1,win,2,lost" selected="0">
+    <remark page="0" value="进行中"/>
+    <remark page="1" value="胜利"/>
+    <remark page="2" value="失败"/>
+  </controller>
+  <displayList>
+    <image id="n0_ch1x" name="n0" src="grck7n" fileName="Background/white_gradient2.png" pkg="8or992ba" xy="0,44" size="670,30" color="#334a72">
+      <gearDisplay controller="ctrlBg" pages="1"/>
+    </image>
+    <component id="n10_vjqh" name="atkHead" src="aut6kg" fileName="Comp/Other/LordIcon.xml" pkg="d415evci" xy="10,23" scale="0.5,0.5"/>
+    <component id="n11_vjqh" name="defHead" src="aut6kg" fileName="Comp/Other/LordIcon.xml" pkg="d415evci" xy="660,23" scale="0.5,0.5"/>
+    <component id="n5_ch1x" name="barAtk" src="aut6kb" fileName="Comp/ProgressBar/HpProgressBar.xml" pkg="d415evci" xy="301,53" size="245,12" scale="-0.9,1" controller="ctrlHpCount,1">
+      <ProgressBar value="50" max="100"/>
+    </component>
+    <component id="n6_ch1x" name="barDef" src="aut6kb" fileName="Comp/ProgressBar/HpProgressBar.xml" pkg="d415evci" xy="442,53" size="245,12" scale="0.9,1" controller="ctrlHpCount,0">
+      <ProgressBar value="50" max="100"/>
+    </component>
+    <image id="n9_degm" name="n9" src="ch1x7" fileName="Image/dead.png" xy="136,30">
+      <gearDisplay controller="ctrlWin" pages="1,2"/>
+      <gearXY controller="ctrlWin" pages="0,1" values="136,30|489,-14" default="99,-14"/>
+    </image>
+    <loader id="n3_ch1x" name="n3" xy="314,4" size="75,54" group="n8_ch1x" url="ui://4hvli2lech1x6"/>
+    <loader id="n4_ch1x" name="n4" xy="363,31" size="66,57" group="n8_ch1x" url="ui://4hvli2lech1x5"/>
+    <group id="n8_ch1x" name="n8" xy="314,4" size="115,84"/>
+    <text id="n12_vjqh" name="txtAtkName" xy="79,70" size="230,36" fontSize="22" color="#ffffff" vAlign="middle" autoSize="none" singleLine="true" text="[LOL]SyncTon777"/>
+    <text id="n13_vjqh" name="txtDefName" xy="433,70" size="230,36" fontSize="22" color="#ffffff" align="right" vAlign="middle" autoSize="none" singleLine="true" text="[LOL]SncyTon888"/>
+  </displayList>
+</component>

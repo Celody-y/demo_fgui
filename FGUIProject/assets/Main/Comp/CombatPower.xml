@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="200,38" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n6_cknm" name="n6" src="cknm22g" fileName="Background/main_down_bg.png" pkg="8or992ba" xy="0,0" size="214,39"/>
+    <image id="n4_p0ei" name="n4" src="grckhb" fileName="Other/mainres_icon_leaderboard_power.png" pkg="8or992ba" xy="3,-5" pivot="0.5,0.5" size="50,50"/>
+    <text id="n5_p0ei" name="txtPower" xy="48,1" size="152,36" fontSize="26" color="#d9d919" vAlign="middle" leading="0" autoSize="none" bold="true" italic="true" text="123,456,789"/>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.9"/>
+</component>

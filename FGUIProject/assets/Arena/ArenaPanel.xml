@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,1334">
+  <displayList>
+    <image id="n0_degm" name="bgShadow" src="up0d1z7" fileName="Background/white_block.png" pkg="8or992ba" xy="-860,-140" size="2440,1560">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <loader id="n1_degm" name="bg" xy="0,0" pivot="0.5,0.5" size="750,1334" url="ui://o288bdbqly070" align="center" vAlign="middle" fill="scaleFree">
+      <relation target="" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </loader>
+    <component id="n4_degm" name="rank3" src="degma" fileName="Comp/RankFrameFull.xml" pkg="4hvli2le" xy="475,349" group="n6_degm" scale="0.8,0.8" controller="ctrlRank,2"/>
+    <component id="n3_degm" name="rank2" src="degma" fileName="Comp/RankFrameFull.xml" pkg="4hvli2le" xy="1,252" group="n6_degm" scale="0.9,0.9" controller="ctrlRank,1"/>
+    <component id="n2_degm" name="rank1" src="degma" fileName="Comp/RankFrameFull.xml" pkg="4hvli2le" xy="229,77" group="n6_degm"/>
+    <group id="n6_degm" name="n6" xy="1,77" size="802,826" advanced="true">
+      <relation target="" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </group>
+    <image id="n7_degm" name="n7" src="grck7n" fileName="Background/white_gradient2.png" pkg="8or992ba" xy="102,980" size="550,124" group="n12_degm" color="#212840"/>
+    <component id="n8_degm" name="btnBox" src="degmks" fileName="Comp/Button/BtnBase.xml" pkg="d415evci" xy="114,993" size="60,60" group="n12_degm" scale="2.5,2.5">
+      <Button icon="ui://8or992bap0ei5"/>
+    </component>
+    <component id="n9_degm" name="btn_challenge" src="t3dbjn" fileName="Comp/Button/BtnSimpleGeneral.xml" pkg="d415evci" xy="332,1036" size="154,46" group="n12_degm" scale="1.8,1.8" controller="ctrlState,0,ctrlTxtColor,1"/>
+    <text id="n10_degm" name="txtRank" xy="281,982" pivot="0,0.5" size="158,34" group="n12_degm" fontSize="24" color="#ffffff" vAlign="middle" autoSize="none" singleLine="true" text="我的排名："/>
+    <text id="n11_degm" name="txtRankVal" xy="440,975" size="80,44" group="n12_degm" fontSize="32" color="#ffffff" align="right" vAlign="middle" autoSize="none" bold="true" singleLine="true" text="999+"/>
+    <group id="n12_degm" name="n12" xy="102,975" size="550,129" advanced="true">
+      <relation target="" sidePair="center-center,bottom-bottom"/>
+    </group>
+    <component id="n14_degm" name="closeButton" src="t3dbjf" fileName="Comp/Button/BtnClose.xml" pkg="d415evci" xy="40,32" scale="2.5,2.5"/>
+    <component id="n15_quww" name="btn_arena_amount" src="aut6kf" fileName="Comp/Button/BtnResource.xml" pkg="d415evci" xy="547,33" scale="1.5,1.5" controller="ctrlResType,8"/>
+  </displayList>
+</component>

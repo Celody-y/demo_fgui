@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="360,50" extention="Label">
+  <controller name="ctrlInputType" alias="输入类型" exported="true" pages="0,,1,,2,,3," selected="1">
+    <remark page="0" value="默认"/>
+    <remark page="1" value="登录框"/>
+    <remark page="2" value="输入框"/>
+    <remark page="3" value="联盟输入框"/>
+  </controller>
+  <displayList>
+    <loader id="n1_tzds" name="n1" xy="0,0" size="360,50" url="ui://8or992batzds227" fill="scaleFree">
+      <gearIcon controller="ctrlInputType" pages="2,3" values="ui://8or992baup0d1ux|ui://8or992batzds226" default="ui://8or992batzds227"/>
+    </loader>
+    <text id="n2_tzds" name="title" xy="10,8" size="340,34" fontSize="24" color="#ffffff" vAlign="middle" leading="0" autoSize="shrink" singleLine="true" autoClearText="true" text="123456" input="true">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+</component>

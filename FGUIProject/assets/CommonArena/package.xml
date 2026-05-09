@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="4hvli2le">
+  <resources>
+    <component id="ch1x0" name="CompareCell.xml" path="/Comp/" exported="true"/>
+    <image id="ch1x1" name="arena_1.png" path="/Image/" exported="true"/>
+    <image id="ch1x2" name="arena_2.png" path="/Image/" exported="true"/>
+    <image id="ch1x3" name="arena_3.png" path="/Image/" exported="true"/>
+    <image id="ch1x4" name="arena_9.png" path="/Image/" exported="true"/>
+    <image id="ch1x5" name="arena_s.png" path="/Image/" exported="true"/>
+    <image id="ch1x6" name="arena_v.png" path="/Image/" exported="true"/>
+    <image id="ch1x7" name="dead.png" path="/Image/" exported="true"/>
+    <component id="ch1x8" name="GamePlayerInformation.xml" path="/Comp/" exported="true"/>
+    <image id="degm9" name="arena_head.png" path="/Image/" exported="true"/>
+    <component id="degma" name="RankFrameFull.xml" path="/Comp/" exported="true"/>
+    <image id="degmb" name="panel_img_07.png" path="/Image/" exported="true" scale="9grid" scale9grid="21,1,4,2"/>
+    <image id="quwwc" name="icon_arena_coin.png" path="/Image/" exported="true"/>
+  </resources>
+  <publish name="" genCode="true"/>
+</packageDescription>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="126,44" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <controller name="ctrlResType" alias="资源类型" exported="true" pages="0,food,1,wood,2,steel,3,oil,4,gem,6,gold,7,spirit,8,arena" selected="7">
+    <remark page="0" value="食物"/>
+    <remark page="1" value="木头"/>
+    <remark page="2" value="铁矿"/>
+    <remark page="3" value="布匹"/>
+    <remark page="4" value="黄金"/>
+    <remark page="5" value="铜币"/>
+    <remark page="6" value="仙石"/>
+    <remark page="7" value="挑战令"/>
+  </controller>
+  <displayList>
+    <graph id="n3_aut6" name="n3" xy="10,10" pivot="0,0.5" size="116,24" type="rect" fillColor="#e619233b">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <loader id="n4_aut6" name="iconType" xy="0,2" pivot="0.5,0.5" size="40,40" url="ui://4hvli2lequwwc" align="center" vAlign="middle" fill="scale">
+      <gearIcon controller="ctrlResType" pages="0,1,2,3,4,6,7,8" values="ui://8or992bajoq0m6|ui://8or992bajoq0lg|ui://8or992bajoq0lq|ui://8or992bajoq0ko|ui://8or992bajoq0mw|ui://8or992bajoq0np|ui://8or992baq6ov22h|ui://4hvli2lequwwc"/>
+    </loader>
+    <text id="n5_aut6" name="txtCount" xy="40,6" pivot="0,0.5" size="86,32" fontSize="22" color="#ffffff" vAlign="middle" leading="0" autoSize="shrink" bold="true" text="0">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+    <text id="n6_aut6" name="txtAdd" xy="40,42" size="53,32" visible="false" fontSize="22" color="#00ff33" vAlign="middle" leading="0" bold="true" shadowColor="#000000" shadowOffset="1,1" text="+666"/>
+  </displayList>
+  <Button/>
+</component>

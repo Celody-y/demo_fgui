@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="144,144" mask="n0_aut6">
+  <controller name="ctrlState" alias="头像变灰" pages="0,,1," selected="0">
+    <remark page="0" value="正常"/>
+    <remark page="1" value="灰显"/>
+  </controller>
+  <displayList>
+    <graph id="n0_aut6" name="mask" xy="0,0" size="144,144" type="eclipse"/>
+    <loader id="n1_aut6" name="headIcon" xy="0,0" pivot="0.5,0.5" size="144,144" url="ui://8or992backnm22f" align="center" vAlign="middle" fill="scaleFree">
+      <gearColor controller="ctrlState" pages="0" values="#ffffff" default="#999999"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+  </displayList>
+</component>

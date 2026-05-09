@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="d415evci">
+  <resources>
+    <font id="grck1" name="FontMapFightBuffNum.fnt" path="/Font/"/>
+    <component id="grckg6" name="TextTips.xml" path="/Tips/" exported="true"/>
+    <component id="grckg7" name="AttributeTips.xml" path="/Tips/" exported="true"/>
+    <component id="joq0j5" name="CriticalStrikeTitle.xml" path="/Comp/Ani/" exported="true"/>
+    <component id="gx87ja" name="RedPoint.xml" path="/Comp/Other/" exported="true"/>
+    <component id="t3dbje" name="BtnCheckBox.xml" path="/Comp/Button/"/>
+    <component id="t3dbjf" name="BtnClose.xml" path="/Comp/Button/" exported="true"/>
+    <component id="t3dbjn" name="BtnSimpleGeneral.xml" path="/Comp/Button/" exported="true"/>
+    <component id="t3dbjo" name="BtnSimpleIcon.xml" path="/Comp/Button/"/>
+    <component id="f8xkjr" name="StarBtn.xml" path="/Comp/Other/"/>
+    <component id="f8xkjs" name="Toggle.xml" path="/Comp/Button/" exported="true"/>
+    <component id="f8xkjt" name="IconItemBase.xml" path="/Comp/Bag/base/"/>
+    <component id="ml5zju" name="IconProductionSpeed.xml" path="/Comp/Bag/base/"/>
+    <component id="ml5zjv" name="BtnItemBag.xml" path="/Comp/Bag/base/"/>
+    <component id="hjj2jw" name="BtnItemBagCell.xml" path="/Comp/Bag/"/>
+    <component id="aut6k8" name="EquipRevealTipsPanel.xml" path="/Comp/Equip/"/>
+    <component id="aut6kb" name="HpProgressBar.xml" path="/Comp/ProgressBar/" exported="true"/>
+    <component id="aut6kc" name="LoadProgressBar.xml" path="/Comp/ProgressBar/"/>
+    <component id="aut6kf" name="BtnResource.xml" path="/Comp/Button/" exported="true"/>
+    <component id="aut6kg" name="LordIcon.xml" path="/Comp/Other/" exported="true"/>
+    <component id="aut6kh" name="lordiconImage.xml" path="/Comp/Other/base/"/>
+    <component id="tzdski" name="BtnLoadingService.xml" path="/Comp/Button/" exported="true"/>
+    <component id="tzdskj" name="InputField.xml" path="/Comp/Txt/" exported="true"/>
+    <image id="tzdskk" name="ui_DL_shangcidenglu_01.png" path="/Image/FontImage/"/>
+    <component id="tzds24" name="WindowTips.xml" path="/Tips/" exported="true"/>
+    <component id="tzdskm" name="NormalBtn.xml" path="/demo/"/>
+    <image id="tzdskn" name="ui_DL_anniuxiao_01.png" path="/demo/登录注册/登录注册/" scale9grid="44,21,19,42"/>
+    <image id="tzdsko" name="ui_DL_an_queding_01.png" path="/demo/登录注册/登录注册/"/>
+    <component id="p0eikp" name="Btnvip.xml" path="/Comp/Other/" exported="true"/>
+    <component id="p0eikq" name="ResourceViewScene.xml" path="/Comp/Main/" exported="true"/>
+    <component id="p0eikr" name="ResourceView.xml" path="/Comp/Main/" exported="true"/>
+    <component id="degmks" name="BtnBase.xml" path="/Comp/Button/" exported="true"/>
+    <component id="vjqhkt" name="BtnSkip.xml" path="/Comp/Button/" exported="true"/>
+  </resources>
+  <publish name="" genCode="true" codePath="E:\UN\client\UGFGameTemplate\Assets\GameMain\Scripts\FairyGUI"/>
+</packageDescription>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="350,300" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <controller name="ctrlBuildType" alias="建筑类型" exported="true" pages="0,MainCenter,1,Equip,2,Shop,3,Arena" selected="0">
+    <remark page="0" value="宗门大殿"/>
+    <remark page="1" value="练器房"/>
+    <remark page="2" value="万宝阁"/>
+    <remark page="3" value="通天峰"/>
+  </controller>
+  <displayList>
+    <image id="n3_cknm" name="n3" src="cknmr" fileName="Image/BuildTitleBg.jpeg" xy="15,44" group="n6_cknm" scale="1,1.2"/>
+    <text id="n4_cknm" name="n4" xy="17,65" size="43,126" group="n6_cknm" fontSize="22" color="#996600" align="center" vAlign="middle" autoSize="none" text="宗门大殿">
+      <gearText controller="ctrlBuildType" pages="0,1,2,3" values="宗门大殿|锻造坊|万宝阁|通天峰"/>
+    </text>
+    <group id="n6_cknm" name="n6" xy="15,44" size="46,149"/>
+    <loader id="n7_cknm" name="icon" xy="131,82" pivot="0.5,0.5" size="138,135" scale="2,2" alpha="0" url="ui://oqhrfec6cknmt" align="center" vAlign="middle" fill="scaleNoBorder"/>
+  </displayList>
+  <Button downEffect="dark" downEffectValue="0.8"/>
+</component>

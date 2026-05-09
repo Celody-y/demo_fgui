@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="vjg4n7rp">
+  <resources>
+    <sound id="jqak1" name="btnMusic.mp3" path="/" exported="true"/>
+    <image id="jqak2" name="quanlity_1.png" path="/通用资源/"/>
+    <image id="jqak3" name="quanlity_0.png" path="/通用资源/"/>
+    <image id="jqak4" name="bk.png" path="/通用资源/"/>
+    <image id="jqak8" name="quanlity_2.png" path="/通用资源/"/>
+    <image id="jqaki" name="quanlity_3.png" path="/通用资源/"/>
+    <image id="jqakj" name="quanlity_5.png" path="/通用资源/"/>
+    <image id="jqakk" name="ui_TY_lvseshuzi_07.png" path="/通用资源/"/>
+    <image id="jqakl" name="ui_TY_lvseshuzi_06.png" path="/通用资源/"/>
+    <image id="jqakm" name="ui_TY_lvseshuzi_05.png" path="/通用资源/"/>
+    <image id="jqakn" name="ui_TY_lvseshuzi_04.png" path="/通用资源/"/>
+    <image id="jqako" name="ui_TY_lvseshuzi_03.png" path="/通用资源/"/>
+    <image id="jqakp" name="ui_TY_lvseshuzi_02.png" path="/通用资源/"/>
+    <image id="jqakq" name="quanlity_4.png" path="/通用资源/"/>
+    <image id="jqakr" name="ui_TY_lvseshuzi_01.png" path="/通用资源/"/>
+    <image id="jqaks" name="ui_TY_juesemignzidi_01.png" path="/通用资源/"/>
+    <image id="jqakt" name="ui_TY_fanhui_01.png" path="/通用资源/"/>
+    <image id="jqaku" name="ui_TY_erjikuang_01.png" path="/通用资源/" exported="true" scale="9grid" scale9grid="81,98,53,23"/>
+    <image id="jqakv" name="ui_TY_di_shensebj_01.png" path="/通用资源/"/>
+    <image id="jqakw" name="ui_TY_daojudiban_01.png" path="/通用资源/"/>
+    <image id="jqakx" name="ui_TY_biaotilan_01.png" path="/通用资源/" exported="true"/>
+    <image id="jqaky" name="ui_TY_lvseshuzi_00.png" path="/通用资源/"/>
+    <image id="jqak1z" name="ui_TY_lvseshuzi_08.png" path="/通用资源/"/>
+    <image id="jqak20" name="ui_TY_lvseshuzi_09.png" path="/通用资源/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

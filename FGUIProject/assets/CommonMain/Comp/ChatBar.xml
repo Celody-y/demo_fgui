@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="25,6" extention="ProgressBar">
+  <controller name="ctrlColour" alias="颜色" exported="true" pages="0,white,1,green,2,blue,3,yello" selected="3">
+    <remark page="0" value="白"/>
+    <remark page="1" value="绿"/>
+    <remark page="2" value="蓝"/>
+    <remark page="3" value="黄"/>
+  </controller>
+  <displayList>
+    <image id="n0_n9gy" name="bg" src="gx871jc" fileName="Other/main_chat_channal_bg.png" pkg="8or992ba" xy="0,0"/>
+    <loader id="n1_n9gy" name="icon" xy="0,-2" size="25,10" url="ui://8or992bagx871k1" align="center" vAlign="middle">
+      <gearIcon controller="ctrlColour" pages="0,1,2,3" values="ui://8or992bagx871lo|ui://8or992bagx871jb|ui://8or992bagx871ln|ui://8or992bagx871k1"/>
+    </loader>
+  </displayList>
+  <ProgressBar/>
+</component>

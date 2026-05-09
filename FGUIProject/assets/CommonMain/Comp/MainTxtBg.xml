@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="130,60">
+  <controller name="ctrlTxt" alias="文本内容" exported="true" pages="0,hero,1,task,2,bag,3,guild,4,world" selected="0">
+    <remark page="0" value="英雄"/>
+    <remark page="1" value="任务"/>
+    <remark page="2" value="背包"/>
+    <remark page="3" value="仙盟"/>
+    <remark page="4" value="大世界"/>
+  </controller>
+  <displayList>
+    <image id="n1_wr72" name="n1" src="up0d1tn" fileName="Background/dialogue_name_bg.png" pkg="8or992ba" xy="10,8" size="110,46" group="n4_wr72"/>
+    <text id="n3_wr72" name="n3" xy="10,8" size="110,46" group="n4_wr72" fontSize="22" color="#333333" align="center" vAlign="middle" autoSize="none" bold="true" text="弟子">
+      <gearText controller="ctrlTxt" pages="0,1,2,3,4" values="弟子|任务|背包|仙盟|大世界"/>
+    </text>
+    <group id="n4_wr72" name="n4" xy="10,8" size="110,46" advanced="true"/>
+  </displayList>
+</component>

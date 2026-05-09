@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="520,86">
+  <controller name="ctrlType" alias="聊天频道" exported="true" pages="0,world,1,kingdom,2,guild,3,persion" selected="0">
+    <remark page="0" value="世界"/>
+    <remark page="1" value="王国"/>
+    <remark page="2" value="联盟"/>
+    <remark page="3" value="私聊"/>
+  </controller>
+  <displayList>
+    <richtext id="n0_n9gy" name="txtChat" xy="0,0" size="520,86" fontSize="22" color="#ffffff" leading="0" ubb="true" autoSize="none" shadowColor="#000000" shadowOffset="0,1" text="人之初，性本善。性相近，习相远。苟不教，性乃迁。教之道，贵以专。昔孟母，择邻处。子不学，断机杼。">
+      <relation target="" sidePair="top-top,rightext-right"/>
+    </richtext>
+    <graph id="n1_n9gy" name="n1" xy="2,3" size="45,24" group="n3_n9gy" type="rect" fillColor="#ff6052e8">
+      <gearColor controller="ctrlType" pages="0,1,2" values="#6052e8|#427dc0|#b79e53" default="#b2598f"/>
+      <relation target="n2_n9gy" sidePair="width-width"/>
+    </graph>
+    <text id="n2_n9gy" name="title" xy="4,2" size="40,26" group="n3_n9gy" fontSize="18" color="#ffffff" bold="true" text="世界">
+      <gearText controller="ctrlType" pages="1,2,3" values="王国|帮会|私聊" default="世界"/>
+    </text>
+    <group id="n3_n9gy" name="boxtitle" xy="2,2" size="45,26" advanced="true"/>
+  </displayList>
+</component>

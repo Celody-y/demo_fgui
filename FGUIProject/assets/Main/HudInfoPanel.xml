@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,1334" opaque="false">
+  <displayList>
+    <component id="n0_p0ei" name="playerInfo" src="p0ei9" fileName="Comp/PlayerInfo.xml" xy="14,20" size="337,171"/>
+    <component id="n1_wr72" name="resInfo" src="p0eikq" fileName="Comp/Main/ResourceViewScene.xml" pkg="d415evci" xy="514,25" controller="ctrlShowType,0"/>
+  </displayList>
+</component>

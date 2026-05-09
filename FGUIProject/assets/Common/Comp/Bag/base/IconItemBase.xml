@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="150,150" pivot="0.5,0.5">
+  <controller name="ctrlQuality" alias="品质" exported="true" pages="0,,1,,2,,3,,4,,5,,6," selected="3">
+    <remark page="0" value="白"/>
+    <remark page="1" value="绿"/>
+    <remark page="2" value="蓝"/>
+    <remark page="3" value="紫"/>
+    <remark page="4" value="橙"/>
+    <remark page="5" value="红"/>
+    <remark page="6" value="灰"/>
+  </controller>
+  <controller name="ctrlQualityVisible" alias="显示品质" exported="true" pages="0,hide,1,show" selected="1">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlCount" alias="物品数量" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlNew" alias="是否新物品" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlMask" alias="遮罩" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏遮罩"/>
+    <remark page="1" value="显示遮罩"/>
+  </controller>
+  <controller name="ctrlCountColor" alias="物品数量颜色" exported="true" pages="0,white,1,red,2,green" selected="0">
+    <remark page="0" value="白"/>
+    <remark page="1" value="红"/>
+    <remark page="2" value="绿"/>
+  </controller>
+  <controller name="ctrlSelect" alias="是否选中" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlTroop" alias="士兵等级" exported="true" pages="0,hide,1,,2,,3,,4,,5," selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="1级"/>
+    <remark page="2" value="2级"/>
+    <remark page="3" value="3级"/>
+    <remark page="4" value="4级"/>
+    <remark page="5" value="5级"/>
+  </controller>
+  <displayList>
+    <image id="n0_f8xk" name="imgSelect" src="f8xk1zw" fileName="Background/item_bg_select.png" pkg="8or992ba" xy="-6,-6" size="162,162">
+      <gearDisplay controller="ctrlSelect" pages="1"/>
+    </image>
+    <loader id="n1_f8xk" name="loaderQuality" xy="0,0" size="150,150" url="ui://8or992bajoq0nr" align="center" vAlign="middle" fill="scaleFree">
+      <gearDisplay controller="ctrlQualityVisible" pages="1"/>
+      <gearIcon controller="ctrlQuality" pages="0,1,2,3,4,5,6" values="ui://8or992baup0d1uy|ui://8or992bajoq0la|ui://8or992bajoq0m2|ui://8or992bajoq0nr|ui://8or992bajoq0ns|ui://8or992bajoq0nt|ui://8or992bajoq0lb"/>
+    </loader>
+    <loader id="n3_f8xk" name="loaderItem" xy="75,75" pivot="0.5,0.5" anchor="true" size="150,150" url="ui://8or992bajoq0ws" align="center" vAlign="middle" fill="scale">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <text id="n4_f8xk" name="txtCount" xy="7,104" pivot="0.5,0" size="136,44" fontSize="32" color="#ffffff" align="right" vAlign="middle" leading="0" autoSize="none" strokeColor="#000000" strokeSize="2" text="99">
+      <gearDisplay controller="ctrlCount" pages="1"/>
+      <gearColor controller="ctrlCountColor" pages="0,1,2" values="#ffffff,#000000|#ff0000,#000000|#00ff00,#000000"/>
+    </text>
+    <image id="n5_f8xk" name="imgNew" src="grck48" fileName="Other/new.png" pkg="8or992ba" xy="0,-3" size="73,20">
+      <gearDisplay controller="ctrlNew" pages="1"/>
+    </image>
+    <image id="n6_f8xk" name="imgCheck" src="grckea" fileName="Other/check_01.png" pkg="8or992ba" xy="24,24" pivot="0.5,0.5" size="102,102" color="#00ff00">
+      <gearDisplay controller="ctrlMask" pages="1"/>
+    </image>
+    <graph id="n7_f8xk" name="iamMask" xy="5,5" size="140,140" aspect="true" type="rect" fillColor="#80000000">
+      <gearDisplay controller="ctrlMask" pages="1"/>
+    </graph>
+    <loader id="n8_ml5z" name="level" xy="7,3" size="43,47" group="n9_ml5z" scale="1.2,1.2" touchable="false" align="center" vAlign="middle">
+      <gearIcon controller="ctrlTroop" pages="1,2,3,4,5" values="ui://8or992bat3db1zi|ui://8or992bat3db1zj|ui://8or992bat3db1zk|ui://8or992bat3db1zl|ui://8or992bat3db1zm" default=""/>
+    </loader>
+    <group id="n9_ml5z" name="boxLevelGroup" xy="7,3" size="43,47" advanced="true">
+      <gearDisplay controller="ctrlTroop" pages="1,2,3,4,5"/>
+    </group>
+  </displayList>
+  <transition name="in">
+    <item time="0" type="Alpha" tween="true" startValue="0" endValue="1" duration="4" ease="Linear"/>
+    <item time="0" type="Scale" tween="true" startValue="0.3,0.3" endValue="1,1" duration="5" ease="Back.Out"/>
+  </transition>
+</component>

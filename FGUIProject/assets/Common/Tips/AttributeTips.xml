@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="535,56" extention="Label">
+  <controller name="c1" pages="1,power,2,deal" selected="0"/>
+  <displayList>
+    <image id="n6_grck" name="icon" src="grck11" fileName="Image/power_tips.png" xy="45,5" pivot="0.5,0.5" size="444,46" group="n8_grck" pkg="8or992ba">
+      <relation target="" sidePair="center-center"/>
+    </image>
+    <loader id="n9_grck" name="n41" xy="138,10" size="35,35" group="n10_grck" url="ui://8or992bajoq0l2" align="center" vAlign="middle" fill="scale">
+      <gearDisplay controller="c1" pages=""/>
+      <gearIcon controller="c1" pages="1,2" values="ui://8or992bajoq0l2|ui://8or992bajoq0l4"/>
+    </loader>
+    <text id="n1_grck" name="desc" xy="178,8" pivot="1,0.5" size="116,39" group="n3_grck" fontSize="28" color="#ffffff" align="right" vAlign="middle" bold="true" shadowColor="#000000" shadowOffset="1,1" text="統帥戰力"/>
+    <text id="n2_grck" name="value" xy="296,8" pivot="0,0.5" size="100,39" group="n3_grck" fontSize="28" color="#66ff33" vAlign="middle" autoSize="none" bold="true" shadowColor="#000000" shadowOffset="0,1" text="+10000"/>
+    <group id="n3_grck" name="boxTxt" xy="178,8" size="218,39" group="n10_grck" advanced="true" layout="hz" colGap="2" excludeInvisibles="true">
+      <relation target="" sidePair="center-center"/>
+    </group>
+    <group id="n10_grck" name="boxPower" xy="138,8" size="258,39" group="n8_grck" advanced="true" layout="hz" colGap="5" excludeInvisibles="true"/>
+    <group id="n8_grck" name="boxEffect" xy="45,5" size="444,46" advanced="true"/>
+  </displayList>
+</component>

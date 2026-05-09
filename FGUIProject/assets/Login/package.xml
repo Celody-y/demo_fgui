@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="vpwoec67">
+  <resources>
+    <image id="jqaka" name="ui_TY_xuanzekuang_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqakb" name="ui_TY_gouxuan_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqakc" name="ui_DL_zhuangshi_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqakd" name="ui_DL_xuanzefuwuqi_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqake" name="ui_DL_weihu_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqakf" name="ui_DL_shangcidenglu_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqakh" name="ui_DL_new_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqakz" name="ui_DL_liuchang_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak10" name="ui_DL_kuang_01.png" path="/demo/登录注册/登录注册/" scale="9grid" scale9grid="17,16,34,32"/>
+    <image id="jqak11" name="ui_DL_jinruyouxi_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1k" name="ui_DL_huobao_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1l" name="ui_DL_fuwuqixuanze_02.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1m" name="ui_DL_fuwuqixuanze_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1n" name="ui_DL_fuwuqiliebiao_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1o" name="ui_DL_fanhua_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1p" name="ui_DL_dianjihuanqu_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1q" name="ui_DL_an_zhuce_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1r" name="ui_DL_an_quxiao_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1s" name="ui_DL_an_queding_01.png" path="/demo/登录注册/登录注册/"/>
+    <image id="jqak1t" name="ui_DL_anniuxiao_01.png" path="/demo/登录注册/登录注册/" scale9grid="44,21,19,42"/>
+    <image id="jqak5" name="账号登陆.jpg" path="/demo/示意图/"/>
+    <image id="jqak6" name="账号注册.jpg" path="/demo/示意图/"/>
+    <image id="jqak7" name="服务器选择2.jpg" path="/demo/示意图/"/>
+    <image id="jqak9" name="服务器选择.jpg" path="/demo/示意图/"/>
+    <image id="jqakg" name="提示.jpg" path="/demo/示意图/"/>
+    <component id="jqak0" name="TipWindow.xml" path="/demo/"/>
+    <component id="jqak1" name="NormalBtn.xml" path="/demo/"/>
+    <component id="jqak2" name="WindowTip.xml" path="/demo/"/>
+    <component id="qxfn1v" name="LoginWindow.xml" path="/demo/"/>
+    <component id="qxfn1w" name="LoginBKWindow.xml" path="/" exported="true"/>
+    <component id="qxfn1x" name="CheckBox.xml" path="/demo/"/>
+    <image id="sni51z" name="BK.png" path="/Image/"/>
+    <component id="tzds20" name="LoginWindow.xml" path="/" exported="true"/>
+    <component id="tzdskl" name="TipsWindow.xml" path="/" exported="true"/>
+    <image id="jytr2" name="BK.jpeg" path="/Image/" exported="true"/>
+  </resources>
+  <publish name="" genCode="true" codePath="E:\UN\client\UGFGameTemplate\Assets\GameMain\Scripts\FairyGUI"/>
+</packageDescription>

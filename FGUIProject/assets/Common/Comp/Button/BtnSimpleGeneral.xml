@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="154,46" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <controller name="ctrlColor" alias="背景颜色" exported="true" pages="0,default,1,grey,2,green,5,blue,3,orange,4,red" selected="0">
+    <remark page="0" value="默认"/>
+    <remark page="1" value="灰色"/>
+    <remark page="2" value="绿色"/>
+    <remark page="3" value="蓝色"/>
+    <remark page="4" value="橙色"/>
+    <remark page="5" value="红色"/>
+  </controller>
+  <controller name="ctrlState" exported="true" pages="0,text,1,icon" selected="0">
+    <remark page="0" value="文本"/>
+    <remark page="1" value="图标"/>
+  </controller>
+  <controller name="ctrlRed" alias="红点提示" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlTxtColor" alias="字体颜色" exported="true" pages="0,default,1,black,2,white,6,blue,3,green,4,red,5,orange" selected="4">
+    <remark page="0" value="默认"/>
+    <remark page="1" value="黑"/>
+    <remark page="2" value="白"/>
+    <remark page="3" value="蓝"/>
+    <remark page="4" value="绿"/>
+    <remark page="5" value="红"/>
+    <remark page="6" value="橙"/>
+  </controller>
+  <displayList>
+    <loader id="n5_t3db" name="btnLoder" xy="0,0" pivot="0.5,0.5" size="154,46" url="ui://8or992bamstr22l" align="center" vAlign="middle" fill="scaleFree">
+      <gearIcon controller="ctrlColor" pages="0,1,2,5,3,4" values="ui://8or992bamstr22l|ui://8or992bagx871pg|ui://8or992bagx871py|ui://8or992bagx871pd|ui://8or992bagx871pv|ui://8or992bagx871pa"/>
+    </loader>
+    <loader id="n4_t3db" name="icon" xy="0,0" pivot="0.5,0.5" size="154,46" scale="0.8,0.6" url="ui://8or992baup0d1t9" align="center" vAlign="middle" fill="scaleFree">
+      <gearDisplay controller="ctrlState" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <richtext id="n6_t3db" name="title" xy="2,0" pivot="0.5,0.5" size="150,46" fontSize="22" color="#006400" align="center" vAlign="middle" leading="0" ubb="true" autoSize="shrink" bold="true" autoClearText="true" text="[img]ui://8or992baup0d1r4[/img]asdf">
+      <gearDisplay controller="ctrlState" pages="0"/>
+      <gearColor controller="ctrlTxtColor" pages="1,6,3,4,5" values="#000000,#000000|#4169e1,#000000|#006400,#000000|#ff0000,#000000|#ff6600,#000000" default="#ffffff,#000000"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <component id="n7_t3db" name="redPoint" src="gx87ja" fileName="Comp/Other/RedPoint.xml" xy="134,-8" controller="ctrlText,0">
+      <gearDisplay controller="ctrlRed" pages="1"/>
+      <relation target="" sidePair="right-right,top-top"/>
+    </component>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.9"/>
+</component>

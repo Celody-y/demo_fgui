@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="260,20" extention="ProgressBar">
+  <controller name="ctrlTxt" alias="显示文本" pages="0,hide,1,show" selected="1">
+    <remark page="0" value="隐藏文本"/>
+    <remark page="1" value="显示文本"/>
+  </controller>
+  <controller name="ctrlTxtType" alias="文本类型" pages="0,,1," selected="0">
+    <remark page="0" value="单个进度"/>
+    <remark page="1" value="前缀和进度"/>
+  </controller>
+  <displayList>
+    <image id="n0_aut6" name="n0" src="up0d1x8" fileName="Background/slider_bg_01.png" pkg="8or992ba" xy="-5,-3" size="270,26">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_aut6" name="bar" src="up0d1x7" fileName="Background/slider_bar.png" pkg="8or992ba" xy="0,2" size="260,16" color="#66cc33">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n2_aut6" name="txtDesc" xy="14,-5" size="64,29" group="n4_aut6" fontSize="20" color="#ffffff" align="center" vAlign="middle" strokeColor="#000000" text="采集量">
+      <gearDisplay controller="ctrlTxtType" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+      <relation target="n3_aut6" sidePair="right-left"/>
+    </text>
+    <text id="n3_aut6" name="txt" xy="80,-5" size="98,29" group="n4_aut6" fontSize="20" color="#ffffff" vAlign="middle" bold="true" singleLine="true" text="20.000000">
+      <gearXY controller="ctrlTxtType" pages="0" values="80,-5" default="131,-5"/>
+    </text>
+    <group id="n4_aut6" name="boxVal" xy="14,-5" size="164,29" advanced="true">
+      <gearDisplay controller="ctrlTxt" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+  <ProgressBar titleType="valueAndmax"/>
+</component>

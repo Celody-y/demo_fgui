@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="96,114" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <controller name="ctrlRedPoint" alias="红点显示" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlType" alias="显示内容" exported="true" pages="0,hero,1,task,2,bag,3,guild,4,world" selected="0">
+    <remark page="0" value="英雄"/>
+    <remark page="1" value="任务"/>
+    <remark page="2" value="背包"/>
+    <remark page="3" value="联盟"/>
+    <remark page="4" value="世界"/>
+  </controller>
+  <controller name="ctrlLock" alias="解锁" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <displayList>
+    <image id="n5_n9gy" name="n5" src="gx871ns" fileName="Other/main_btn_lock.png" pkg="8or992ba" xy="1,10" pivot="0.5,0.5" size="94,94" group="n8_n9gy">
+      <gearDisplay controller="ctrlLock" pages="1"/>
+    </image>
+    <loader id="n4_n9gy" name="icon" xy="8,16" pivot="0.5,0.5" size="80,80" group="n8_n9gy" url="ui://oqhrfec6p0ei7" align="center" vAlign="middle" fill="scale">
+      <gearDisplay controller="ctrlLock" pages="0"/>
+      <gearIcon controller="ctrlType" pages="0,1,2,3,4" values="ui://oqhrfec6p0ei7|ui://8or992bap0ei8|ui://8or992bap0ei5|ui://8or992bap0ei6|ui://oqhrfec6n9gy4"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <text id="n3_n9gy" name="title" xy="0,72" pivot="0.5,0.5" size="96,32" group="n8_n9gy" visible="false" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" strokeColor="#000000" shadowColor="#000000" shadowOffset="1,2" text="英雄">
+      <gearDisplay controller="ctrlLock" pages="0"/>
+      <gearText controller="ctrlType" pages="0,1,2,3,4" values="英雄|任务|背包|帮会|大世界"/>
+      <relation target="" sidePair="width-width,center-center,bottom-bottom"/>
+    </text>
+    <component id="n7_n9gy" name="redPoint" src="gx87ja" fileName="Comp/Other/RedPoint.xml" pkg="d415evci" xy="62,10" group="n8_n9gy">
+      <gearDisplay controller="ctrlLock" pages="0"/>
+      <gearDisplay2 controller="ctrlRedPoint" pages="1" condition="0"/>
+    </component>
+    <group id="n8_n9gy" name="boxItem" xy="0,10" size="96,94" advanced="true"/>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.9"/>
+</component>

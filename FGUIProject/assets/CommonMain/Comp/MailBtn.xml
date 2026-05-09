@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="65,65" restrictSize="62,0,62,0" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <controller name="ctrlRed" alias="红点提示" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <displayList>
+    <loader id="n3_n9gy" name="icon" xy="2,2" size="61,61" url="ui://8or992bap0ei22b" align="center" vAlign="middle" fill="scale">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </loader>
+    <component id="n5_p0ei" name="redPoint" src="gx87ja" fileName="Comp/Other/RedPoint.xml" pkg="d415evci" xy="41,-8" scale="0.9,0.9">
+      <gearDisplay controller="ctrlRed" pages="1"/>
+    </component>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.9"/>
+</component>

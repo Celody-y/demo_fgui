@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="281,29" pivot="0.5,0.5" anchor="true" extention="Label">
+  <displayList>
+    <image id="n1_grck" name="n1" src="grck7n" fileName="Background/white_gradient2.png" pkg="8or992ba" xy="0,0" pivot="0.5,0.5" size="280,24" group="n2_grck" color="#ffffcc">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n0_grck" name="title" xy="99,5" pivot="0.5,0.5" size="81,22" group="n2_grck" fontSize="14" color="#ff6600" align="center" vAlign="middle" autoClearText="true" text="您使用了xxx">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+    <group id="n2_grck" name="n2" xy="0,0" size="280,27" advanced="true"/>
+  </displayList>
+  <transition name="in">
+    <item time="0" type="Scale" tween="true" startValue="2,1" endValue="1,1" duration="6"/>
+    <item time="12" type="Alpha" tween="true" startValue="1" endValue="0" duration="6"/>
+    <item time="12" type="XY" tween="true" startValue="0,0" endValue="0,-26" duration="6"/>
+  </transition>
+</component>

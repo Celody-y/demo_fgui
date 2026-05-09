@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="48,48">
+  <controller name="ctrlStar" alias="显示星星" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <displayList>
+    <loader id="n0_f8xk" name="bg" xy="0,0" size="48,48" url="ui://8or992bagrck22" align="center" vAlign="middle" fill="scale">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <loader id="n1_f8xk" name="star" xy="0,0" size="48,48" url="ui://8or992bagrck21" align="center" vAlign="middle" fill="scale">
+      <gearDisplay controller="ctrlStar" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+  </displayList>
+</component>

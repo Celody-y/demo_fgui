@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="40,40" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="1"/>
+  <controller name="closetype" alias="关闭按钮类型" exported="true" pages="0,,1,,2," selected="0"/>
+  <displayList>
+    <loader id="n3_t3db" name="n3" xy="0,0" pivot="0.5,0.5" size="40,40" url="ui://8or992badegm22j" fill="scale">
+      <gearIcon controller="closetype" pages="0,1,2" values="ui://8or992badegm22j|ui://8or992badegm22k|ui://8or992bagrckid"/>
+    </loader>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.8"/>
+</component>

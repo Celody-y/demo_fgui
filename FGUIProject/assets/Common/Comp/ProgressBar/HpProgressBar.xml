@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="270,18" extention="ProgressBar">
+  <controller name="ctrlDouble" alias="双层进度条" pages="0,hide,1,show" selected="1">
+    <remark page="0" value="隐藏双层"/>
+    <remark page="1" value="显示双层"/>
+  </controller>
+  <controller name="ctrlHpCount" alias="血量层数" exported="true" pages="0,,1,,2,,3,,4," selected="4">
+    <remark page="0" value="红"/>
+    <remark page="1" value="绿"/>
+    <remark page="2" value="蓝"/>
+    <remark page="3" value="紫"/>
+    <remark page="4" value="橙"/>
+  </controller>
+  <displayList>
+    <image id="n0_aut6" name="n0" src="up0d1x8" fileName="Background/slider_bg_01.png" pkg="8or992ba" xy="-5,-4" size="280,26">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n3_aut6" name="next_bar" src="up0d1x7" fileName="Background/slider_bar.png" pkg="8or992ba" xy="0,1" size="270,16" color="#660099">
+      <gearDisplay controller="ctrlDouble" pages="1"/>
+      <gearColor controller="ctrlHpCount" pages="0,2,3,4" values="#333333|#00ff00|#00ffff|#660099" default="#ff0000"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_aut6" name="bar" src="up0d1x7" fileName="Background/slider_bar.png" pkg="8or992ba" xy="0,1" size="270,16" color="#ff6600">
+      <gearColor controller="ctrlHpCount" pages="0,1,2,3,4" values="#ff0000|#00ff00|#00ffff|#660099|#ff6600"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+  </displayList>
+  <ProgressBar/>
+</component>

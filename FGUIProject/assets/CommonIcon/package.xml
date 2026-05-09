@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="8or992ba">
+  <resources>
+    <image id="joq0ko" name="icon_oil.png" path="/ResourceIcon/" exported="true"/>
+    <image id="joq0lc" name="item_add.png" path="/ResourceIcon/" exported="true"/>
+    <image id="joq0lg" name="icon_wood.png" path="/ResourceIcon/" exported="true"/>
+    <image id="joq0lq" name="icon_steel.png" path="/ResourceIcon/" exported="true"/>
+    <image id="joq0m6" name="icon_food.png" path="/ResourceIcon/" exported="true"/>
+    <image id="joq0mw" name="icon_gem.png" path="/ResourceIcon/" exported="true"/>
+    <image id="joq0np" name="icon_gold.png" path="/ResourceIcon/" exported="true"/>
+    <image id="joq0q2" name="normal_02.png" path="/ResourceIcon/" exported="true"/>
+    <image id="joq01ay" name="icon_frame03.png" path="/LordInfo/" exported="true"/>
+    <image id="joq01az" name="icon_frame02.png" path="/LordInfo/" exported="true"/>
+    <image id="joq01b0" name="icon_frame01.png" path="/LordInfo/" exported="true"/>
+    <image id="grckht" name="btn_s_checkbox_off.png" path="/Other/" exported="true"/>
+    <image id="grckhs" name="btn_s_checkbox_on.png" path="/Other/" exported="true"/>
+    <image id="grckio" name="btn_s_slider.png" path="/Other/" exported="true"/>
+    <image id="grckin" name="btn_s_slider02.png" path="/Other/" exported="true"/>
+    <image id="grckid" name="btn_x_01.png" path="/Operate/" exported="true"/>
+    <image id="grckgr" name="goto_arrow.png" path="/Other/" exported="true"/>
+    <image id="grckga" name="icon_service.png" path="/Other/" exported="true"/>
+    <image id="grckhb" name="mainres_icon_leaderboard_power.png" path="/Other/" exported="true"/>
+    <image id="grckh7" name="popup_tips_down.png" path="/Other/" exported="true"/>
+    <image id="gx871it" name="main_power_frame.png" path="/Other/" exported="true"/>
+    <image id="gx871iv" name="main_talk_bg.png" path="/Background/" exported="true"/>
+    <image id="gx871iy" name="main_vip_bg.png" path="/Other/" exported="true"/>
+    <image id="gx871jb" name="main_chat_channal_04.png" path="/Other/" exported="true"/>
+    <image id="gx871jc" name="main_chat_channal_bg.png" path="/Other/" exported="true"/>
+    <image id="gx871jd" name="main_chat_guild.png" path="/Other/" exported="true"/>
+    <image id="gx871k1" name="main_chat_channal_03.png" path="/Other/" exported="true"/>
+    <image id="gx871ki" name="text_bg.png" path="/Arena/" exported="true"/>
+    <image id="gx871kq" name="white_block_commonMain.png" path="/Other/" exported="true"/>
+    <image id="gx871l2" name="redbot.png" path="/Other/" exported="true"/>
+    <image id="gx871l3" name="red_dot_02.png" path="/Other/" exported="true"/>
+    <image id="gx871ln" name="main_chat_channal_02.png" path="/Other/" exported="true"/>
+    <image id="gx871lo" name="main_chat_channal_01.png" path="/Other/" exported="true"/>
+    <image id="gx871ns" name="main_btn_lock.png" path="/Other/" exported="true"/>
+    <image id="gx871p7" name="back_pagebg.png" path="/Background/" exported="true"/>
+    <image id="gx871pa" name="btn_attack02.png" path="/Background/" exported="true"/>
+    <image id="gx871pd" name="btn_blue02.png" path="/Background/" exported="true"/>
+    <image id="gx871pg" name="btn_brown02.png" path="/Background/" exported="true"/>
+    <image id="gx871pv" name="btn_orange02.png" path="/Background/" exported="true"/>
+    <image id="gx871py" name="btn_reward02.png" path="/Background/" exported="true"/>
+    <image id="grckea" name="check_01.png" path="/Other/" exported="true"/>
+    <image id="grck2z" name="lock.png" path="/Other/" exported="true"/>
+    <image id="grck48" name="new.png" path="/Other/" exported="true"/>
+    <image id="grck14" name="popup_tips.png" path="/Other/" exported="true" scale="9grid" scale9grid="89,55,59,44"/>
+    <image id="grck7j" name="u_arena_battle_duizhanbiaotidi.png" path="/Arena/" exported="true"/>
+    <image id="grck7k" name="u_arena_battle_duizhanbiaotidi2.png" path="/Arena/" exported="true"/>
+    <image id="grck7u" name="vip_vip1.png" path="/Other/" exported="true"/>
+    <image id="up0d1s7" name="bg_attribute.png" path="/Background/" exported="true"/>
+    <image id="up0d1t9" name="check_01.png" path="/Background/" exported="true"/>
+    <image id="up0d1tn" name="dialogue_name_bg.png" path="/Background/" exported="true"/>
+    <image id="up0d1vs" name="panel_icon_search.png" path="/Background/" exported="true"/>
+    <image id="up0d1wo" name="popup_tips.png" path="/Background/" exported="true" scale="9grid" scale9grid="92,33,59,63"/>
+    <image id="up0d1x7" name="slider_bar.png" path="/Background/" exported="true"/>
+    <image id="up0d1x8" name="slider_bg_01.png" path="/Background/" exported="true" scale="9grid" scale9grid="8,9,9,8"/>
+    <image id="up0d1xm" name="switch_handle.png" path="/Background/" exported="true"/>
+    <image id="up0d1z7" name="white_block.png" path="/Background/" exported="true" scale="9grid" scale9grid="3,3,6,6"/>
+    <image id="up0d1z9" name="white_gradiant1.png" path="/Background/" exported="true"/>
+    <image id="grck7n" name="white_gradient2.png" path="/Background/" exported="true" scale="9grid" scale9grid="10,2,146,36"/>
+    <image id="up0d1zh" name="worldboss_skill_bg.png" path="/Background/" exported="true"/>
+    <image id="f8xk1zw" name="item_bg_select.png" path="/Background/" exported="true" scale="9grid" scale9grid="14,14,28,28"/>
+    <image id="hjj220s" name="equip_bg_selected.png" path="/Background/" exported="true"/>
+    <image id="hjj220t" name="icon_zb_01.png" path="/Background/" exported="true"/>
+    <image id="tzds227" name="login_inputbox.png" path="/Background/" exported="true" scale="9grid" scale9grid="6,10,13,29"/>
+    <image id="p0ei22b" name="main_btn_mail.png" path="/Other/" exported="true"/>
+    <image id="cknm22c" name="icon_frame2.png" path="/LordInfo/" exported="true"/>
+    <image id="cknm22d" name="icon_lord01.png" path="/LordInfo/" exported="true"/>
+    <image id="cknm22e" name="icon_lord02.png" path="/LordInfo/" exported="true"/>
+    <image id="cknm22f" name="icon_lord03.png" path="/LordInfo/" exported="true"/>
+    <image id="cknm22g" name="main_down_bg.png" path="/Background/" exported="true"/>
+    <image id="q6ov22h" name="icon_diamond.png" path="/ResourceIcon/" exported="true"/>
+    <image id="degm22i" name="icon_arena_coin.png" path="/ResourceIcon/" exported="true"/>
+    <image id="p0ei5" name="icon_main_bag.png" path="/Main/" exported="true"/>
+    <image id="p0ei6" name="icon_main_guild.png" path="/Main/" exported="true"/>
+    <image id="p0ei8" name="icon_main_renwu.png" path="/Main/" exported="true"/>
+    <image id="degm22j" name="btn_close1.png" path="/Operate/" exported="true"/>
+    <image id="degm22k" name="btn_close2.png" path="/Operate/" exported="true"/>
+    <image id="mstr22l" name="btn_bg.png" path="/Background/" exported="true"/>
+    <image id="vjqh22m" name="skip_back.png" path="/Other/" exported="true"/>
+  </resources>
+  <publish name="" genCode="true" codePath="E:\UN\client\UGFGameTemplate\Assets\GameMain\Scripts\FairyGUI"/>
+</packageDescription>

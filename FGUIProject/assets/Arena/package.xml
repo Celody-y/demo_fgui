@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="o288bdbq">
+  <resources>
+    <image id="ly070" name="ArenaBg.png" path="/Image/" exported="true"/>
+    <component id="degm1" name="ArenaPanel.xml" path="/" exported="true"/>
+    <component id="mstr2" name="ArenaFightPanel.xml" path="/" exported="true"/>
+  </resources>
+  <publish name="" genCode="true"/>
+</packageDescription>

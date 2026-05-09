@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="126,44">
+  <controller name="resType" alias="资源类型" exported="true" pages="0,food,1,wood,2,steel,3,oil,4,gem,5,gold,9,spirit" selected="0">
+    <remark page="0" value="食物"/>
+    <remark page="1" value="木头"/>
+    <remark page="2" value="铁矿"/>
+    <remark page="3" value="布匹"/>
+    <remark page="4" value="黄金"/>
+    <remark page="5" value="铜币"/>
+    <remark page="6" value="仙石"/>
+    <action type="change_page" fromPage="" toPage="0" objectId="n0_p0ei" controller="ctrlResType" targetPage="0"/>
+    <action type="change_page" fromPage="" toPage="1" objectId="n0_p0ei" controller="ctrlResType" targetPage="1"/>
+    <action type="change_page" fromPage="" toPage="2" objectId="n0_p0ei" controller="ctrlResType" targetPage="2"/>
+    <action type="change_page" fromPage="" toPage="3" objectId="n0_p0ei" controller="ctrlResType" targetPage="3"/>
+    <action type="change_page" fromPage="" toPage="4" objectId="n0_p0ei" controller="ctrlResType" targetPage="4"/>
+    <action type="change_page" fromPage="" toPage="5" objectId="n0_p0ei" controller="ctrlResType" targetPage="6"/>
+    <action type="change_page" fromPage="" toPage="9" objectId="n0_p0ei" controller="ctrlResType" targetPage="7"/>
+  </controller>
+  <displayList>
+    <component id="n0_p0ei" name="asmResource" src="aut6kf" fileName="Comp/Button/BtnResource.xml" xy="0,0" pivot="0.5,0.5">
+      <relation target="" sidePair="width-width"/>
+    </component>
+  </displayList>
+</component>

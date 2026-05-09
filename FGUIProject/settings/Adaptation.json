@@ -1,0 +1,24 @@
+{
+  "scaleMode": "ScaleWithScreenSize",
+  "screenMathMode": "MatchWidthOrHeight",
+  "designResolutionX": 750,
+  "designResolutionY": 1334,
+  "devices": [
+    {
+      "name": "标准(竖屏)",
+      "resolutionX": 1080,
+      "resolutionY": 1920
+    },
+    {
+      "name": "宽屏",
+      "resolutionX": 1440,
+      "resolutionY": 3200
+    },
+    {
+      "name": "Ipad",
+      "resolutionX": 1768,
+      "resolutionY": 2208
+    }
+  ],
+  "fileName": "Adaptation"
+}

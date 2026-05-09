@@ -1,0 +1,46 @@
+{
+  "font": "Sans CJK SC Bold",
+  "fontSize": 22,
+  "textColor": "#ffffff",
+  "fontAdjustment": false,
+  "colorScheme": [
+    "白色 #ffffff",
+    "黑色 #010101",
+    "灰色 #b9c0c8",
+    "浅蓝 #dce4ff",
+    "中蓝 #616e8e",
+    "深蓝 #31384a",
+    "浅绿 #44f385",
+    "深绿 #36763c",
+    "标签绿 #4cff65",
+    "红色 #ff3c3c",
+    "黄色 #ffc630",
+    "橙色 #ed9100",
+    "品质-蓝 #4597ff",
+    "品质-紫 #ce4eff",
+    "分割线70% #474d58",
+    "深色底板90% #15181"
+  ],
+  "fontSizeScheme": [
+    "最小 20",
+    "通用 22",
+    "通用 26",
+    "小标题 28",
+    "小标题 32",
+    "界面标题 36",
+    "界面标题 44"
+  ],
+  "fontScheme": [
+    "默认字体"
+  ],
+  "scrollBars": {
+    "horizontal": "",
+    "vertical": "",
+    "defaultDisplay": "visible"
+  },
+  "tipsRes": "",
+  "buttonClickSound": "",
+  "pivot": "default",
+  "listClearOnPublish": false,
+  "fileName": "Common"
+}

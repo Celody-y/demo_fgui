@@ -1,0 +1,15 @@
+info size=12 resizable=true colored=true
+char id=37 img=grck2 xoffset=0 yoffset=0 xadvance=0
+char id=43 img=grcki xoffset=0 yoffset=0 xadvance=0
+char id=44 img=grckh xoffset=0 yoffset=0 xadvance=0
+char id=45 img=grckg xoffset=0 yoffset=0 xadvance=0
+char id=48 img=grckf xoffset=0 yoffset=0 xadvance=0
+char id=49 img=grcke xoffset=0 yoffset=0 xadvance=0
+char id=50 img=grckd xoffset=0 yoffset=0 xadvance=0
+char id=51 img=grckc xoffset=0 yoffset=0 xadvance=0
+char id=52 img=grckj xoffset=0 yoffset=0 xadvance=0
+char id=53 img=grckb xoffset=0 yoffset=0 xadvance=0
+char id=54 img=grck9 xoffset=0 yoffset=0 xadvance=0
+char id=55 img=grck8 xoffset=0 yoffset=0 xadvance=0
+char id=56 img=grck7 xoffset=0 yoffset=0 xadvance=0
+char id=57 img=grck6 xoffset=0 yoffset=0 xadvance=0

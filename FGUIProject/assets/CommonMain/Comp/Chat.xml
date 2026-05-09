@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,96" mask="n0_n9gy">
+  <controller name="ctrlRed" alias="红点" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlIcon" alias="聊天频道" exported="true" pages="0,world,1,kingdom,2,guild,3,persion" selected="0">
+    <remark page="0" value="世界"/>
+    <remark page="1" value="王国"/>
+    <remark page="2" value="帮会"/>
+    <remark page="3" value="个人"/>
+  </controller>
+  <displayList>
+    <graph id="n0_n9gy" name="maskBg" xy="-15,-53" size="530,164" alpha="0.1" touchable="false" type="rect">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <loader id="n2_n9gy" name="chatIcon" xy="4,7" size="2,82" url="ui://8or992bagx871jd" fill="scale" autoSize="true">
+      <relation target="" sidePair="middle-middle,left-left"/>
+    </loader>
+    <loader id="n1_n9gy" name="onClickIcon" xy="0,-10" size="500,106" alpha="0" url="ui://8or992bagx871kq" fill="scaleFree">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <list id="n3_n9gy" name="glistChat" xy="10,-10" size="300,6" touchable="false" layout="row" defaultItem="ui://ocyr99a7n9gy1">
+      <relation target="" sidePair="left-left,top-top"/>
+      <item controllers="ctrlColour,0"/>
+      <item controllers="ctrlColour,1"/>
+      <item controllers="ctrlColour,2"/>
+      <item controllers="ctrlColour,3"/>
+    </list>
+    <list id="n4_n9gy" name="glistContent" xy="10,0" size="480,96" overflow="scroll" defaultItem="ui://ocyr99a7n9gy2">
+      <relation target="" sidePair="width-width,height-height,left-left,top-top"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n5_n9gy" name="redPoint" src="gx87ja" fileName="Comp/Other/RedPoint.xml" pkg="d415evci" xy="462,-20">
+      <gearDisplay controller="ctrlRed" pages="1"/>
+      <relation target="" sidePair="right-right,top-top"/>
+      <Label title="1"/>
+    </component>
+  </displayList>
+</component>

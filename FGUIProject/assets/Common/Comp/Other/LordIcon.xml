@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="160,160">
+  <controller name="ctrlHeadFrame" alias="显示头像框" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlRed" alias="红点提示" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlHpBar" alias="血条提示" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <displayList>
+    <image id="n5_cknm" name="n5" src="cknm22c" fileName="LordInfo/icon_frame2.png" pkg="8or992ba" xy="0,0" pivot="0.5,0.5" size="160,160"/>
+    <component id="n1_aut6" name="headIcon" src="aut6kh" fileName="Comp/Other/base/lordiconImage.xml" xy="8,8"/>
+    <loader id="n2_aut6" name="headFrame" xy="-12,-12" pivot="0.5,0.5" size="185,185" url="ui://8or992bajoq01b0" fill="scaleFree">
+      <gearDisplay controller="ctrlHeadFrame" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <component id="n3_aut6" name="bar" src="aut6kb" fileName="Comp/ProgressBar/HpProgressBar.xml" xy="0,160" size="160,14" controller="ctrlHpCount,1">
+      <gearDisplay controller="ctrlHpBar" pages="1"/>
+      <relation target="" sidePair="width-width,center-center,bottom-bottom"/>
+      <ProgressBar value="100" max="100"/>
+    </component>
+    <component id="n4_aut6" name="redPoint" src="gx87ja" fileName="Comp/Other/RedPoint.xml" xy="128,4" controller="ctrlText,1">
+      <gearDisplay controller="ctrlRed" pages="1"/>
+      <relation target="" sidePair="right-right,top-top"/>
+    </component>
+  </displayList>
+</component>

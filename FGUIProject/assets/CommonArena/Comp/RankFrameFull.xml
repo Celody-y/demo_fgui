@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="328,554">
+  <controller name="ctrlRank" alias="排名" exported="true" pages="0,one,1,second,2,third,3,other" selected="0">
+    <remark page="0" value="第一"/>
+    <remark page="1" value="第二"/>
+    <remark page="2" value="第三"/>
+    <remark page="3" value="其他"/>
+  </controller>
+  <displayList>
+    <loader id="n0_degm" name="flag" xy="4,0" pivot="0.5,0.5" size="317,556" align="center" vAlign="middle" clearOnPublish="true">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <image id="n1_degm" name="n1" src="degm9" fileName="Image/arena_head.png" xy="66,50" pivot="0.5,0.5" group="n4_degm"/>
+    <loader id="n2_degm" name="n2" xy="108,-9" size="106,98" group="n4_degm" url="ui://4hvli2lech1x1" fill="scaleFree">
+      <gearIcon controller="ctrlRank" pages="0,1,2" values="ui://4hvli2lech1x1|ui://4hvli2lech1x2|ui://4hvli2lech1x3" default="ui://4hvli2lech1x4"/>
+    </loader>
+    <component id="n3_degm" name="n3" src="aut6kg" fileName="Comp/Other/LordIcon.xml" pkg="d415evci" xy="92,68" group="n4_degm" scale="0.88,0.88"/>
+    <group id="n4_degm" name="n4" xy="66,-9" size="190,259" advanced="true"/>
+    <image id="n5_degm" name="n5" src="grck7n" fileName="Background/white_gradient2.png" pkg="8or992ba" xy="14,254" size="300,54" alpha="0.5" color="#000000"/>
+    <text id="n6_degm" name="txtName" xy="164,280" pivot="0.5,0.5" anchor="true" size="300,36" fontSize="24" color="#ffffff" align="center" vAlign="middle" ubb="true" autoSize="shrink" bold="true" singleLine="true" text="[LOL]SyncTon8888"/>
+    <text id="n7_degm" name="txtPower" xy="97,320" size="150,34" group="n9_degm" fontSize="24" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" bold="true" singleLine="true" text="987,654,321"/>
+    <image id="n18_degm" name="n18" src="degmb" fileName="Image/panel_img_07.png" xy="54,362" size="220,6" group="n9_degm"/>
+    <image id="n8_degm" name="n8" src="grckhb" fileName="Other/mainres_icon_leaderboard_power.png" pkg="8or992ba" xy="59,316" group="n9_degm"/>
+    <group id="n9_degm" name="boxPower" xy="54,316" size="220,52" advanced="true"/>
+    <text id="n11_degm" name="txtIntegralVal" xy="97,377" size="150,34" group="n15_degm" fontSize="24" color="#ffffff" align="center" autoSize="shrink" bold="true" singleLine="true" text="99999"/>
+    <image id="n19_degm" name="n19" src="degmb" fileName="Image/panel_img_07.png" xy="54,417" size="220,6" group="n15_degm"/>
+    <image id="n14_degm" name="n14" src="degm22i" fileName="ResourceIcon/icon_arena_coin.png" pkg="8or992ba" xy="59,374" group="n15_degm"/>
+    <group id="n15_degm" name="boxIntegral" xy="54,374" size="220,49" advanced="true"/>
+    <graph id="n16_degm" name="n16" xy="134,445" pivot="0.5,0.5" size="60,60" alpha="0.6" rotation="45" type="rect" fillColor="#ff333333" corner="10"/>
+    <component id="n17_degm" name="btnSee" src="degmks" fileName="Comp/Button/BtnBase.xml" pkg="d415evci" xy="124,434" size="80,80">
+      <Button icon="ui://8or992baup0d1vs"/>
+    </component>
+  </displayList>
+</component>

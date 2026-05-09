@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="53,40" extention="Label">
+  <controller name="ctrlMultipleColor" alias="倍数颜色" exported="true" pages="0,default,1,2,2,3,3,5" selected="3">
+    <remark page="0" value="默认"/>
+    <remark page="1" value="2倍"/>
+    <remark page="2" value="3倍"/>
+    <remark page="3" value="5倍"/>
+  </controller>
+  <displayList>
+    <text id="n0_joq0" name="title" xy="-17,-6" pivot="0.5,0.5" size="88,56" fontSize="42" color="#ff3333" align="center" vAlign="middle" leading="2" bold="true" strokeColor="#333333" strokeSize="2" singleLine="true" autoClearText="true" text="-6875">
+      <gearSize controller="ctrlMultipleColor" pages="0,1,2,3" values="110,56,1,1|64,42,1,1|76,49,1,1|88,56,1,1"/>
+      <gearColor controller="ctrlMultipleColor" pages="0,1,2,3" values="#ffffff,#ff6633|#ffcc33,#666633|#ff9900,#333333|#ff3333,#333333"/>
+      <gearFontSize controller="ctrlMultipleColor" pages="0,1,2,3" values="42|30|36|42"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+  <transition name="in">
+    <item time="0" type="Alpha" target="n0_joq0" tween="true" startValue="0" endValue="1" duration="3"/>
+    <item time="0" type="Scale" target="n0_joq0" tween="true" startValue="0.8,0.8" endValue="3,3" duration="3"/>
+    <item time="3" type="Scale" target="n0_joq0" tween="true" startValue="3,3" endValue="1,1" duration="3"/>
+    <item time="6" type="Alpha" target="n0_joq0" value="1"/>
+  </transition>
+  <transition name="out">
+    <item time="0" type="Alpha" target="n0_joq0" tween="true" startValue="1" endValue="0" duration="6"/>
+    <item time="0" type="Scale" target="n0_joq0" tween="true" startValue="1,1" endValue="1.5,1.5" duration="6"/>
+  </transition>
+  <transition name="shake" autoPlayRepeat="-1">
+    <item time="0" type="Shake" target="n0_joq0" value="3,0.5"/>
+  </transition>
+  <transition name="gener">
+    <item time="0" type="Alpha" target="n0_joq0" tween="true" startValue="0" endValue="1" duration="8"/>
+    <item time="0" type="Visible" target="n0_joq0" value="true"/>
+    <item time="0" type="XY" target="n0_joq0" tween="true" startValue="0,30" endValue="0,0" duration="6"/>
+    <item time="8" type="Alpha" target="n0_joq0" tween="true" startValue="1" endValue="0" duration="4"/>
+    <item time="12" type="Visible" target="n0_joq0" value="false"/>
+  </transition>
+</component>

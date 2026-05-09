@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="28,28" extention="Label" initName="redPoint">
+  <controller name="ctrlText" alias="红点角标" exported="true" pages="0,show,1,hide" selected="0">
+    <remark page="0" value="显示数值"/>
+    <remark page="1" value="显示红点"/>
+  </controller>
+  <displayList>
+    <image id="n1_gx87" name="icon" src="gx871l2" fileName="Other/redbot.png" pkg="8or992ba" xy="-2,4" pivot="0.5,0.5">
+      <gearDisplay controller="ctrlText" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n2_gx87" name="n1" src="gx871l3" fileName="Other/red_dot_02.png" pkg="8or992ba" xy="3,3">
+      <gearDisplay controller="ctrlText" pages="1"/>
+    </image>
+    <text id="n0_gx87" name="title" xy="-5,3" pivot="0.5,0.5" size="38,26" fontSize="18" color="#ffffff" align="center" vAlign="middle" leading="0" letterSpacing="-3" autoSize="none" bold="true" text="9">
+      <gearDisplay controller="ctrlText" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+</component>

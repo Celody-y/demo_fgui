@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="ocyr99a7">
+  <resources>
+    <component id="n9gy0" name="BtnFunction.xml" path="/Comp/" exported="true"/>
+    <component id="n9gy1" name="ChatBar.xml" path="/Comp/" exported="true"/>
+    <component id="n9gy2" name="ChatMainCell.xml" path="/Comp/" exported="true"/>
+    <component id="n9gy3" name="Chat.xml" path="/Comp/" exported="true"/>
+    <component id="n9gy4" name="MailBtn.xml" path="/Comp/" exported="true"/>
+    <component id="wr725" name="MainTxtBg.xml" path="/Comp/" exported="true"/>
+  </resources>
+  <publish name="" genCode="true"/>
+</packageDescription>

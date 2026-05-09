@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,1334" designImage="ui://vpwoec67jqakg" designImageAlpha="0">
+  <displayList>
+    <component id="n5_jqak" name="frame" src="jqak2" fileName="WindowTip.xml" xy="2,4">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

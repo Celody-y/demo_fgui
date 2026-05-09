@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,1334">
+  <displayList>
+    <image id="n0_mstr" name="bgShadow" src="up0d1z7" fileName="Background/white_block.png" pkg="8or992ba" xy="-839,-350" size="2440,1560">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <loader id="n1_mstr" name="bg" xy="0,0" pivot="0.5,0.5" size="750,1334" url="ui://o288bdbqly070" align="center" vAlign="middle" fill="scaleFree">
+      <relation target="" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </loader>
+    <component id="n3_vjqh" name="fight_info" src="ch1x8" fileName="Comp/GamePlayerInformation.xml" pkg="4hvli2le" xy="0,522" pivot="0.5,0.5"/>
+    <component id="n4_vjqh" name="hp_info" src="ch1x0" fileName="Comp/CompareCell.xml" pkg="4hvli2le" xy="0,59"/>
+    <component id="n5_vjqh" name="btn_skip" src="vjqhkt" fileName="Comp/Button/BtnSkip.xml" pkg="d415evci" xy="513,1072"/>
+    <graph id="n6_pgdq" name="atk_graph" xy="154,922" size="38,62" type="rect"/>
+    <graph id="n7_pgdq" name="def_graph" xy="569,921" size="38,62" type="rect"/>
+    <component id="n8_umzt" name="atk_strike" src="joq0j5" fileName="Comp/Ani/CriticalStrikeTitle.xml" pkg="d415evci" xy="157,758"/>
+    <component id="n9_umzt" name="def_strike" src="joq0j5" fileName="Comp/Ani/CriticalStrikeTitle.xml" pkg="d415evci" xy="535,758"/>
+  </displayList>
+  <transition name="show_in">
+    <item time="0" type="Alpha" target="n3_vjqh" tween="true" startValue="0" endValue="1" duration="6" ease="Linear"/>
+    <item time="0" type="Scale" target="n3_vjqh" tween="true" startValue="5,5" endValue="1,1" duration="6"/>
+    <item time="12" type="Alpha" target="n3_vjqh" tween="true" startValue="1" endValue="0" duration="6"/>
+    <item time="12" type="XY" target="n3_vjqh" tween="true" startValue="0,522" endValue="831,522" duration="6" ease="Linear"/>
+  </transition>
+  <transition name="bg_scale">
+    <item time="0" type="Scale" target="n1_mstr" tween="true" startValue="1,1" endValue="3,2" duration="24"/>
+    <item time="0" type="XY" target="n1_mstr" tween="true" startValue="0,0" endValue="0,200" duration="24"/>
+  </transition>
+  <transition name="fight_end">
+    <item time="0" type="Alpha" target="n3_vjqh" value="1"/>
+    <item time="0" type="XY" target="n3_vjqh" value="0,522"/>
+  </transition>
+</component>

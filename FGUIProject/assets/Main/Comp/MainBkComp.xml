@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,1334" opaque="false">
+  <displayList>
+    <graph id="n5_q6ov" name="dragArea" xy="-433,0" size="1641,1334"/>
+    <image id="n0_q6ov" name="bg" src="cknmp" fileName="Image/MainCity.jpeg" xy="-433,0" size="1641,1334" aspect="true"/>
+    <component id="n1_q6ov" name="mainCenter" src="cknms" fileName="Comp/BtnBuild.xml" xy="291,451" size="313,280" scale="1.5,1.5" controller="ctrlBuildType,0"/>
+    <component id="n2_q6ov" name="arenaBuild" src="cknms" fileName="Comp/BtnBuild.xml" xy="514,36" size="321,320" controller="ctrlBuildType,3"/>
+    <component id="n3_q6ov" name="equipBuild" src="cknms" fileName="Comp/BtnBuild.xml" xy="-434,356" controller="ctrlBuildType,1"/>
+    <component id="n4_q6ov" name="shopBuild" src="cknms" fileName="Comp/BtnBuild.xml" xy="831,476" size="289,288" scale="1.2,1.2" controller="ctrlBuildType,2"/>
+  </displayList>
+</component>

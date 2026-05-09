@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="50,50" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="1">
+    <remark page="0" value="抬起"/>
+    <remark page="1" value="按下"/>
+  </controller>
+  <displayList>
+    <image id="n0_t3db" name="n0" src="grckht" fileName="Other/btn_s_checkbox_off.png" pkg="8or992ba" xy="6,6" size="38,38">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n1_t3db" name="n1" src="grckhs" fileName="Other/btn_s_checkbox_on.png" pkg="8or992ba" xy="6,6" pivot="0.5,0.5">
+      <gearDisplay controller="button" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+  </displayList>
+  <Button mode="Check"/>
+</component>

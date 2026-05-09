@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,1334" designImage="ui://vpwoec67tzds21" designImageAlpha="0" designImageLayer="1">
+  <displayList>
+    <text id="n0_tzds" name="txtQuestion" xy="27,87" size="92,32" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" text="问题反馈">
+      <relation target="" sidePair="center-center,bottom-bottom"/>
+    </text>
+    <component id="n1_tzds" name="btnQuestion" src="tzdski" fileName="Comp/Button/BtnLoadingService.xml" pkg="d415evci" xy="31,28">
+      <relation target="" sidePair="center-center,bottom-bottom"/>
+    </component>
+    <component id="n2_tzds" name="txtServerIp" src="tzdskj" fileName="Comp/Txt/InputField.xml" pkg="d415evci" xy="188,777" scale="1.03,0.9">
+      <Label prompt="输入IP"/>
+    </component>
+    <component id="n3_tzds" name="txtUserId" src="tzdskj" fileName="Comp/Txt/InputField.xml" pkg="d415evci" xy="188,833" scale="1.03,0.9">
+      <Label prompt="输入账号" keyboardType="4"/>
+    </component>
+    <component id="n5_tzds" name="btnLogin" src="t3dbjn" fileName="Comp/Button/BtnSimpleGeneral.xml" pkg="d415evci" xy="297,938" scale="1.77,1.6" controller="ctrlColor,3,ctrlState,0">
+      <Button title="登录" titleColor="#8c4e19"/>
+    </component>
+    <component id="n6_tzds" name="btnIgg" src="t3dbjn" fileName="Comp/Button/BtnSimpleGeneral.xml" pkg="d415evci" xy="553,937" scale="1.1,1.6" controller="ctrlColor,3,ctrlState,0">
+      <Button title="测试" titleColor="#8c4e19" icon="ui://d415evcitzdskk"/>
+    </component>
+  </displayList>
+</component>

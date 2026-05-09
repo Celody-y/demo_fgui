@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="70,70" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <controller name="ctrlVip" alias="VIP等级" exported="true" pages="0,,1,,2,,3,,4,,5,,6,,7,,8,,9," selected="9"/>
+  <displayList>
+    <image id="n3_p0ei" name="n3" src="gx871iy" fileName="Other/main_vip_bg.png" pkg="8or992ba" xy="-36,-2" size="143,80">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <loader id="n8_cknm" name="n8" xy="7,30" size="55,26" url="ui://oqhrfec6cknmo" align="center" fill="scaleNoBorder">
+      <gearIcon controller="ctrlVip" pages="0,1,2,4,5,6,7,8,9" values="ui://oqhrfec6cknmf|ui://oqhrfec6cknmg|ui://oqhrfec6cknmh|ui://oqhrfec6cknmj|ui://oqhrfec6cknmk|ui://oqhrfec6cknml|ui://oqhrfec6cknmm|ui://oqhrfec6cknmn|ui://oqhrfec6cknmo" default="ui://oqhrfec6cknmi"/>
+    </loader>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.9"/>
+</component>

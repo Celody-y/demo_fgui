@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="190,180" opaque="false">
+  <controller name="ctrlShowType" alias="界面展示类型" exported="true" pages="0,main,1,farm" selected="1">
+    <remark page="0" value="主界面"/>
+    <remark page="1" value="农场"/>
+  </controller>
+  <displayList>
+    <component id="n0_wr72" name="btnFood" src="p0eikr" fileName="Comp/Main/ResourceView.xml" xy="3,0" size="180,40" group="n5_wr72" controller="resType,0">
+      <gearDisplay controller="ctrlShowType" pages="1"/>
+    </component>
+    <component id="n1_wr72" name="btnWood" src="p0eikr" fileName="Comp/Main/ResourceView.xml" xy="3,40" size="180,40" group="n5_wr72" controller="resType,1">
+      <gearDisplay controller="ctrlShowType" pages="1"/>
+    </component>
+    <component id="n2_wr72" name="btnSteel" src="p0eikr" fileName="Comp/Main/ResourceView.xml" xy="3,80" size="180,40" group="n5_wr72" controller="resType,2">
+      <gearDisplay controller="ctrlShowType" pages="1"/>
+    </component>
+    <component id="n3_wr72" name="btnOil" src="p0eikr" fileName="Comp/Main/ResourceView.xml" xy="3,120" size="180,40" group="n5_wr72" controller="resType,3">
+      <gearDisplay controller="ctrlShowType" pages="1"/>
+    </component>
+    <component id="n4_wr72" name="btnGem" src="p0eikr" fileName="Comp/Main/ResourceView.xml" xy="3,0" size="180,40" group="n5_wr72" controller="resType,9">
+      <gearDisplay controller="ctrlShowType" pages="0"/>
+    </component>
+    <group id="n5_wr72" name="res_btn" xy="3,0" size="180,160" advanced="true" layout="vt" excludeInvisibles="true"/>
+  </displayList>
+</component>

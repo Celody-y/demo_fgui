@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="oqhrfec6">
+  <resources>
+    <image id="n9gy4" name="icon_main_world.png" path="/Image/" exported="true"/>
+    <image id="p0ei7" name="icon_main_hero.png" path="/Image/" exported="true"/>
+    <component id="p0ei9" name="PlayerInfo.xml" path="/Comp/" exported="true"/>
+    <component id="p0eia" name="CombatPower.xml" path="/Comp/" exported="true"/>
+    <component id="p0eib" name="PlayerInfoLordHead.xml" path="/Comp/" exported="true"/>
+    <component id="p0eid" name="HudInfoPanel.xml" path="/" exported="true"/>
+    <component id="wr72e" name="MainPanel.xml" path="/" exported="true"/>
+    <image id="cknmf" name="vip0.png" path="/Image/vip/" exported="true"/>
+    <image id="cknmg" name="vip1.png" path="/Image/vip/" exported="true"/>
+    <image id="cknmh" name="vip2.png" path="/Image/vip/" exported="true"/>
+    <image id="cknmi" name="vip3.png" path="/Image/vip/" exported="true"/>
+    <image id="cknmj" name="vip4.png" path="/Image/vip/" exported="true"/>
+    <image id="cknmk" name="vip5.png" path="/Image/vip/" exported="true"/>
+    <image id="cknml" name="vip6.png" path="/Image/vip/" exported="true"/>
+    <image id="cknmm" name="vip7.png" path="/Image/vip/" exported="true"/>
+    <image id="cknmn" name="vip8.png" path="/Image/vip/" exported="true"/>
+    <image id="cknmo" name="vip9.png" path="/Image/vip/" exported="true"/>
+    <image id="cknmp" name="MainCity.jpeg" path="/Image/" exported="true"/>
+    <component id="cknmq" name="MainBKWindow.xml" path="/" exported="true"/>
+    <image id="cknmr" name="BuildTitleBg.jpeg" path="/Image/" exported="true"/>
+    <component id="cknms" name="BtnBuild.xml" path="/Comp/" exported="true"/>
+    <image id="cknmt" name="tx.png" path="/Image/" exported="true"/>
+    <component id="q6ovu" name="MainBkComp.xml" path="/Comp/" exported="true"/>
+    <image id="ly07v" name="main_icon.png" path="/Image/" exported="true" disableTrim="true"/>
+    <image id="ly07w" name="main_icon_big.png" path="/Image/"/>
+  </resources>
+  <publish name="" genCode="true"/>
+</packageDescription>

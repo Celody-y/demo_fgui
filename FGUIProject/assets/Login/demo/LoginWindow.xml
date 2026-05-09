@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,1334">
+  <displayList>
+    <image id="n0_qxfn" name="n0" src="jqak10" fileName="登录注册/登录注册/ui_DL_kuang_01.png" xy="231,348" size="307,64">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n1_qxfn" name="n1" src="jqak10" fileName="登录注册/登录注册/ui_DL_kuang_01.png" xy="229,446" size="307,64">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n2_qxfn" name="n2" xy="246,358" size="58,36" fontSize="26" color="#ffffff" autoSize="none" text="IP：">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n3_qxfn" name="n3" xy="245,457" size="82,36" fontSize="26" color="#ffffff" autoSize="none" text="账号：">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n4_qxfn" name="inputAN" xy="325,359" size="198,36" fontSize="24" color="#ffffff" autoSize="none" text="" input="true" prompt="请输入IP" maxLength="16">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n5_qxfn" name="inputPW" xy="329,459" size="198,36" fontSize="24" color="#ffffff" autoSize="none" text="" input="true" prompt="请输入账号" maxLength="16">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n6_qxfn" name="cbPW" src="qxfn1x" fileName="CheckBox.xml" xy="186,537">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button checked="true" selectedIcon="ui://vpwoec67jqakb"/>
+    </component>
+    <text id="n7_qxfn" name="n7" xy="226,536" size="113,34" fontSize="24" color="#ffffff" autoSize="none" text="记住密码">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n8_qxfn" name="cbAuto" src="qxfn1x" fileName="CheckBox.xml" xy="406,536">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button checked="true" selectedIcon="ui://vpwoec67jqakb"/>
+    </component>
+    <text id="n9_qxfn" name="n8" xy="445,535" size="113,34" fontSize="24" color="#ffffff" autoSize="none" text="自动登录">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n10_qxfn" name="btnRe" src="jqak1" fileName="NormalBtn.xml" xy="108,594">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button icon="ui://vpwoec67jqak1q"/>
+    </component>
+    <component id="n12_qxfn" name="btnSure" src="jqak1" fileName="NormalBtn.xml" xy="439,594">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button icon="ui://vpwoec67jqak1s"/>
+    </component>
+  </displayList>
+  <transition name="show">
+    <item time="0" type="Alpha" tween="true" startValue="0" endValue="1" duration="6"/>
+  </transition>
+  <transition name="hide">
+    <item time="0" type="Alpha" tween="true" startValue="1" endValue="0" duration="6"/>
+  </transition>
+</component>

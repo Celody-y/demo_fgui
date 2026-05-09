@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="149,149" pivot="0.5,0.5" extention="Button">
+  <controller name="ctrlCount" alias="物品数量" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+    <action type="change_page" fromPage="" toPage="" objectId="n3_ml5z" controller="ctrlCount" targetPage="~1"/>
+  </controller>
+  <controller name="ctrlNew" alias="是否新物品" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+    <action type="change_page" fromPage="" toPage="" objectId="n3_ml5z" controller="ctrlNew" targetPage="~1"/>
+  </controller>
+  <controller name="ctrlQuality" alias="品质" exported="true" pages="0,,1,,2,,3,,4,,5,,6," selected="0">
+    <remark page="0" value="白"/>
+    <remark page="1" value="绿"/>
+    <remark page="2" value="蓝"/>
+    <remark page="3" value="紫"/>
+    <remark page="4" value="橙"/>
+    <remark page="5" value="红"/>
+    <remark page="6" value="灰"/>
+    <action type="change_page" fromPage="" toPage="" objectId="n3_ml5z" controller="ctrlQuality" targetPage="~1"/>
+  </controller>
+  <controller name="ctrlQualityVisible" alias="显示品质" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+    <action type="change_page" fromPage="" toPage="" objectId="n3_ml5z" controller="ctrlQualityVisible" targetPage="~1"/>
+  </controller>
+  <controller name="ctrlAdd" alias="新增图标" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="button" exported="true" pages="0,up,1,down" selected="0">
+    <action type="change_page" fromPage="" toPage="0" objectId="n3_ml5z" controller="ctrlSelect" targetPage="0"/>
+    <action type="change_page" fromPage="" toPage="1" objectId="n3_ml5z" controller="ctrlSelect" targetPage="1"/>
+  </controller>
+  <displayList>
+    <component id="n3_ml5z" name="baseItem" src="f8xkjt" fileName="Comp/Icon/base/IconItemBase.xml" xy="0,0" controller="ctrlQuality,0,ctrlQualityVisible,1">
+      <gearDisplay controller="ctrlAdd" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n4_ml5z" name="n4" src="joq0lc" fileName="ResourceIcon/item_add.png" pkg="8or992ba" xy="0,0" pivot="0.5,0.5">
+      <gearDisplay controller="ctrlAdd" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+  </displayList>
+  <Button mode="Radio"/>
+</component>

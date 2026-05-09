@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="750,1334" opaque="false">
+  <controller name="ctrlPowerTip" alias="战力变动提示" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <controller name="ctrlUseTip" alias="物品使用提示" exported="true" pages="0,hide,1,show" selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <displayList>
+    <image id="n16_wr72" name="n16" src="tzds227" fileName="Background/login_inputbox.png" pkg="8or992ba" xy="3,1282" size="745,49"/>
+    <image id="n4_wr72" name="woldChatBg" src="gx871iv" fileName="Background/main_talk_bg.png" pkg="8or992ba" xy="0,965" size="730,200" group="n6_wr72"/>
+    <component id="n5_wr72" name="asmChat" src="n9gy3" fileName="Comp/Chat.xml" pkg="ocyr99a7" xy="2,979" size="700,180" group="n6_wr72" controller="ctrlRed,1"/>
+    <group id="n6_wr72" name="n6" xy="0,965" size="730,200" advanced="true"/>
+    <component id="n7_wr72" name="btnHero" src="n9gy0" fileName="Comp/BtnFunction.xml" pkg="ocyr99a7" xy="-16,1147" size="200,200" group="n12_wr72" controller="ctrlType,0,ctrlLock,0"/>
+    <component id="n8_wr72" name="btnWorld" src="n9gy0" fileName="Comp/BtnFunction.xml" pkg="ocyr99a7" xy="544,1134" size="202,236" group="n12_wr72" controller="ctrlType,4"/>
+    <component id="n9_wr72" name="btnBag" src="n9gy0" fileName="Comp/BtnFunction.xml" pkg="ocyr99a7" xy="285,1182" size="152,168" group="n12_wr72" controller="ctrlType,2"/>
+    <component id="n10_wr72" name="btnTask" src="n9gy0" fileName="Comp/BtnFunction.xml" pkg="ocyr99a7" xy="154,1187" size="158,168" group="n12_wr72" controller="ctrlType,1"/>
+    <component id="n11_wr72" name="btnGuild" src="n9gy0" fileName="Comp/BtnFunction.xml" pkg="ocyr99a7" xy="405,1180" size="170,168" group="n12_wr72" controller="ctrlType,3"/>
+    <group id="n12_wr72" name="functionContent" xy="-16,1134" size="762,236" advanced="true"/>
+    <component id="n13_wr72" name="asmMail" src="n9gy4" fileName="Comp/MailBtn.xml" pkg="ocyr99a7" xy="634,859" scale="2,2"/>
+    <component id="n14_wr72" name="powerTip" src="grckg7" fileName="Tips/AttributeTips.xml" pkg="d415evci" xy="108,267">
+      <gearDisplay controller="ctrlPowerTip" pages="1"/>
+    </component>
+    <component id="n15_wr72" name="useTip" src="grckg6" fileName="Tips/TextTips.xml" pkg="d415evci" xy="363,916">
+      <gearDisplay controller="ctrlUseTip" pages="1"/>
+    </component>
+    <component id="n18_wr72" name="txtHero" src="wr725" fileName="Comp/MainTxtBg.xml" pkg="ocyr99a7" xy="18,1270" touchable="false" controller="ctrlTxt,0">
+      <relation target="n7_wr72" sidePair="width-width,center-center"/>
+    </component>
+    <component id="n19_jytr" name="txtTask" src="wr725" fileName="Comp/MainTxtBg.xml" pkg="ocyr99a7" xy="164,1270" touchable="false" controller="ctrlTxt,1">
+      <relation target="n10_wr72" sidePair="width-width,center-center"/>
+    </component>
+    <component id="n20_jytr" name="txtBag" src="wr725" fileName="Comp/MainTxtBg.xml" pkg="ocyr99a7" xy="299,1270" touchable="false" controller="ctrlTxt,2">
+      <relation target="n9_wr72" sidePair="width-width,center-center"/>
+    </component>
+    <component id="n21_jytr" name="txtGuild" src="wr725" fileName="Comp/MainTxtBg.xml" pkg="ocyr99a7" xy="428,1270" touchable="false" controller="ctrlTxt,3">
+      <relation target="n11_wr72" sidePair="width-width,center-center"/>
+    </component>
+    <component id="n22_jytr" name="txtWorld" src="wr725" fileName="Comp/MainTxtBg.xml" pkg="ocyr99a7" xy="570,1270" touchable="false" controller="ctrlTxt,4">
+      <relation target="n8_wr72" sidePair="width-width,center-center"/>
+    </component>
+  </displayList>
+</component>

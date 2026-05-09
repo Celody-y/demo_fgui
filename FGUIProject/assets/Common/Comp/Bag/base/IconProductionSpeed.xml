@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="210,44">
+  <controller name="ctrlType" alias="资源类型" pages="0,food,1,wood,2,gold" selected="2">
+    <remark page="0" value="食物"/>
+    <remark page="1" value="木材"/>
+    <remark page="2" value="黄金"/>
+  </controller>
+  <displayList>
+    <loader id="n0_hjj2" name="iconImg" xy="0,0" size="44,44" aspect="true" url="ui://8or992bajoq0np" fill="scale">
+      <gearIcon controller="ctrlType" pages="0,1,2" values="ui://8or992bajoq0m6|ui://8or992bajoq0lg|ui://8or992bajoq0np"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </loader>
+    <text id="n1_hjj2" name="txtInfo" xy="46,6" size="164,32" fontSize="22" color="#ffffff" autoSize="shrink" text="+160/分钟"/>
+  </displayList>
+</component>
